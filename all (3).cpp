@@ -1,0 +1,19 @@
+#include <iostream>
+Using namespace std;
+Int main()
+{
+    Int a[20];  // объявляем статический массив, задав максимальную размерность
+    Int n;
+    Cout << “n = “;
+    Cin >> n;   // ввели количество элементов массива
+    For (int i = 0; i < n; ++i)
+    {
+        Cout << “a[“ << i << “] = “;
+        Cin >> a[i];
+        If (a[i] < 0)
+            A[i] = 0;
+    }
+    For (int i = 0; i < n; ++i)
+        Cout << a[i] << “\t”;
+    Return 0;
+}
